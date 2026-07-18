@@ -1,0 +1,9 @@
+{
+  "profile": {"login":"hrsvd","name":"Harshvardhan Singh","bio":"Software engineer building AI infrastructure, backend systems, and open-source tools.","html_url":"https://github.com/hrsvd"},
+  "repositories": [
+    {"name":"remem","description":"An AI work reuse engine for RAG pipelines, AI agents, and LLM applications.","language":"Python","html_url":"https://github.com/hrsvd/remem","topics":["rag","llm","semantic-cache","ai-infrastructure"],"status":"Active"},
+    {"name":"orchestrix","description":"A multi-tenant LLM gateway with provider routing, failover, retries, circuit breakers, and hybrid execution.","language":"Java","html_url":"https://github.com/hrsvd/orchestrix","topics":["llm-gateway","routing","resilience"],"status":"Active"}
+  ],
+  "updated_at":"2026-07-16T00:00:00Z",
+  "note":"Curated fallback; numeric repository metrics intentionally omitted when not verified."
+}

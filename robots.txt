@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://hrsvd.github.io/Portfolio_harsh/sitemap.xml
